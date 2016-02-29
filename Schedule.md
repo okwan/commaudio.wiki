@@ -3,7 +3,7 @@
 | Date | What to do |
 | ------------- | ------------- |
 | Feb 29  | discuss scope and schedule |
-| March 2nd | start design documents |
+| March 2 | start design documents |
 | March 7  | first draft of design done |
 | March 10 | Design is due |
 | March 11 | Start development |
